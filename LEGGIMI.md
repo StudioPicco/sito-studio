@@ -48,4 +48,5 @@ Il testo è nella pagina "Privacy e cookie" (`index.html`, sezione PRIVACY). Va 
 
 ## 7. Immagini
 La foto della testata della pagina Contatti (Piazza della Vittoria) è di Pisanoemanuele, licenza CC BY-SA 4.0: la nota con l'attribuzione in fondo alla pagina Contatti deve restare.
+La foto della home (porto di Genova) è di Jeanblot73, licenza CC BY-SA 4.0: il credito nel piè di pagina deve restare.
 Le altre immagini di sfondo sono state generate con intelligenza artificiale: la nota nel piè di pagina deve restare (AI Act, art. 50). Se aggiungete altre immagini generate con AI che sembrano foto reali, la nota deve coprire anche quelle.
